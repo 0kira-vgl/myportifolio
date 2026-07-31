@@ -2,6 +2,7 @@
 
 import { Title, Subtitle } from "../../components/titleAndSubtitle";
 import { Timeline } from "./timeline";
+import { TypewriterBio } from "./typewriterBio";
 import { useTranslations } from "next-intl";
 import { FaTerminal } from "react-icons/fa6";
 
@@ -35,41 +36,7 @@ export function AboutMe() {
               </div>
 
               <div className="rounded-md bg-white p-4 font-mono text-[15px] text-zinc-800 shadow-lg dark:bg-zinc-950 dark:text-zinc-300">
-                {t.rich("bio1", {
-                  highlight: (chunks) => (
-                    <span className="text-violet-600 dark:text-violet-400">
-                      {chunks}
-                    </span>
-                  ),
-                })}
-                <br />
-                <br />
-                {t.rich("bio2", {
-                  highlight: (chunks) => (
-                    <span className="text-violet-600 dark:text-violet-400">
-                      {chunks}
-                    </span>
-                  ),
-                  mindGroupLink: (chunks) => (
-                    <a
-                      href="https://www.linkedin.com/company/mind-tech/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="relative text-violet-600 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-current after:transition-all after:duration-300 hover:after:w-full dark:text-violet-400"
-                    >
-                      {chunks}
-                    </a>
-                  ),
-                })}
-                <br />
-                <br />
-                {t.rich("bio3", {
-                  highlight: (chunks) => (
-                    <span className="text-violet-600 dark:text-violet-400">
-                      {chunks}
-                    </span>
-                  ),
-                })}
+                <TypewriterBio />
               </div>
             </div>
           </div>

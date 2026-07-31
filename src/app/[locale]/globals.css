@@ -84,6 +84,33 @@ body {
   @apply transition-colors duration-500;
 }
 
+::selection {
+  background-color: #ddd6fe;
+  color: #1e1b2e;
+}
+
+/* terminal cursor — crisp on/off blink instead of a fading pulse */
+@keyframes terminal-blink {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.terminal-cursor {
+  animation: terminal-blink 1.1s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .terminal-cursor {
+    animation: none;
+  }
+}
+
 /* text shadow */
 .text-shadow {
   text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
