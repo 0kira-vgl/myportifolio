@@ -7,9 +7,12 @@ import { NameLogo } from "../../components/nameLogo";
 import { useTranslations } from "next-intl";
 import { ContactCard } from "./contactCard";
 import { Footer } from "../../components/footer";
+import { useLocaleSwitch } from "@/providers/localeSwitchProvider";
+import { getResumeUrl } from "@/lib/resume";
 
 export function Contact() {
   const t = useTranslations("Contact");
+  const { locale } = useLocaleSwitch();
 
   return (
     <section
@@ -31,7 +34,7 @@ export function Contact() {
 
         <div>
           <a
-            href="/Matheus Tiburcio - CV.pdf"
+            href={getResumeUrl(locale)}
             target="_blank"
             rel="noopener noreferrer"
             className={buttonVariants({

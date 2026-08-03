@@ -31,6 +31,8 @@ import {
 import { LanguageToggle } from "./languageToggle";
 import { useTranslations } from "next-intl";
 import { useActiveSection } from "@/hooks/useActiveSection";
+import { useLocaleSwitch } from "@/providers/localeSwitchProvider";
+import { getResumeUrl } from "@/lib/resume";
 import { cn } from "@/lib/utils";
 import * as motion from "framer-motion/client";
 import { Button } from "@/components/ui/button";
@@ -43,6 +45,7 @@ const SECTIONS = ["home", "aboutMe", "skills", "projects", "contact"] as const;
 export function MobileNavBar() {
   const t = useTranslations("Header");
   const active = useActiveSection();
+  const { locale } = useLocaleSwitch();
 
   const links: { key: (typeof SECTIONS)[number]; label: string }[] = [
     { key: "home", label: t("home") },
@@ -236,7 +239,7 @@ export function MobileNavBar() {
                       <MdOutlineMailOutline className="size-4.5" />
                     </a>
                     <a
-                      href="/Matheus Tiburcio - CV.pdf"
+                      href={getResumeUrl(locale)}
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="Download CV"

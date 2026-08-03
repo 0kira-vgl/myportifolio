@@ -7,6 +7,8 @@ import { LuFileSpreadsheet } from "react-icons/lu";
 import { NameLogo } from "./nameLogo";
 import { Separator } from "./ui/separator";
 import { scrollToSection } from "@/lib/scrollToSection";
+import { getResumeUrl } from "@/lib/resume";
+import { useLocaleSwitch } from "@/providers/localeSwitchProvider";
 import {
   Tooltip,
   TooltipContent,
@@ -24,6 +26,7 @@ const textLinkClassName =
 
 export function Footer() {
   const t = useTranslations();
+  const { locale } = useLocaleSwitch();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -121,7 +124,7 @@ export function Footer() {
               matheusgtiburcio@gmail.com
             </a>
             <a
-              href="/Matheus Tiburcio - CV.pdf"
+              href={getResumeUrl(locale)}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-1.5 text-sm font-medium text-zinc-700 transition-colors duration-200 hover:border-violet-400 hover:bg-violet-50 hover:text-violet-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-violet-400 dark:hover:bg-violet-950/40 dark:hover:text-violet-400"
