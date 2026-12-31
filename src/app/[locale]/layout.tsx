@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Inconsolata } from "next/font/google";
 import { ThemeProvider } from "next-themes";
+import { preload } from "react-dom";
 import { getMessages } from "next-intl/server";
 import { LocaleSwitchProvider } from "@/providers/localeSwitchProvider";
 import { FaviconSwitcher } from "@/components/faviconSwitcher";
@@ -27,6 +28,8 @@ export default async function RootLayout({
   params: { locale: string };
 }>) {
   const messages = await getMessages();
+  // fundo do hero é o elemento do LCP e vem do CSS, então o browser o acha tarde
+  preload("/backgrounds/pattern.svg", { as: "image", fetchPriority: "high" });
 
   return (
     <html

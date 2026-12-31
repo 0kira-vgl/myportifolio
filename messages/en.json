@@ -12,14 +12,14 @@
   "Introduction": {
     "titleName": "Hello, I'm Matheus...",
     "titleDev": "Your next developer",
-    "subtitle": "My name is Matheus Tiburcio, a dedicated Front-end developer.",
+    "subtitle": "My name is Matheus Tiburcio, a dedicated Full Stack developer.",
     "down": "Swipe down..."
   },
   "AboutMe": {
     "title": "About Me",
     "subtitle": "Get to know the story behind the developer, the essence of the code.",
     "terminalGreeting": "Hello, I'm Matheus Tiburcio",
-    "bio1": "I hold a <highlight>Technical Degree in Systems Development</highlight> from <highlight>ETEC Rubens de Faria e Souza</highlight> and I'm currently pursuing a <highlight>Computer Science</highlight> degree at UNIP. My passion for technology led me to work as a <highlight>full stack developer</highlight>, building with <highlight>ReactJS, React Native, Next.js and TypeScript</highlight> on the front-end, and <highlight>Node.js and NestJS</highlight> on the back-end.",
+    "bio1": "I hold a <highlight>Technical Degree in Systems Development</highlight> from <highlight>ETEC Rubens de Faria e Souza</highlight> and I'm currently pursuing a <highlight>Computer Science</highlight> degree. My passion for technology led me to work as a <highlight>full stack developer</highlight>, building with <highlight>ReactJS, React Native, Next.js and TypeScript</highlight> on the front-end, and <highlight>Node.js and NestJS</highlight> on the back-end.",
     "bio2": "I've had the opportunity to work on <highlight>international freelance projects</highlight> and I'm currently working as a <highlight>Full Stack Developer</highlight> at <mindGroupLink>Mind Group</mindGroupLink>, a software house, on projects covering the whole stack. What drives me is the <highlight>constant evolution of technology</highlight> and the endless possibilities it brings.",
     "bio3": "Beyond coding, I enjoy <highlight>cooking, reading manga and books, and going to the gym</highlight>. My father was a <highlight>major influence</highlight> in my journey into this field, and I'm always seeking new challenges and growth."
   },
@@ -69,15 +69,29 @@
     "subtitle": "Check out the projects where I put my knowledge into practice.",
     "repoButtonCard": "Repository",
     "privateButtonCard": "Private",
-    "privateTooltip": "This is a closed-source SaaS project",
+    "privateTooltip": "Closed-source project",
     "button": "See more repositories",
     "descriptions": {
-      "notes": "Expert Notes is a note-taking app that lets the user create and manage notes simply and efficiently.",
-      "dailyDiet": "DailyDiet tracks meals, monitors diet progress, and provides motivational feedback with an easy-to-use color-coded interface.",
-      "toDoApp": "A to-do list app where users can add, mark as completed, and delete tasks.",
-      "readFy": "This is my capstone project, an app that aims to encourage reading through goals, a book list, reminders, and more!",
-      "kore": "Kore is a personal finance app that centralizes income, expenses, and monthly/yearly summaries in a simple, visual dashboard."
-    }
+      "kore": "Kore is a personal finance app that centralizes income, expenses, and monthly/yearly summaries in a simple, visual dashboard.",
+      "boopaste": "A different kind of project: a macOS terminal tool written in Rust that turns a copied image into a file path when you paste it. Open source under the MIT license and installable via Homebrew.",
+      "nexoKore": "Website for NexoKore, where we build landing pages, custom systems and automations. Closed-source project.",
+      "minhaTesoura": "A management dashboard for barbershops: role-based checklists, SOPs in PDF, onboarding, messages, sales and access control in one place. Closed-source project.",
+      "florDePitanga": "A kids' and teens' fashion store backed by a full management system: inventory, customer messages and contacts, spreadsheets and lead tracking. Closed-source project.",
+      "caciques": "Website for Barbearia Cacique's, with services, shop, work portfolio, locations and booking. Closed-source project.",
+      "vitoriaBotelho": "Portfolio and resume website for a Human Resources professional, with light and dark themes and a PDF resume.",
+      "launchGrid": "macOS app that brings back the Launchpad app grid, removed in macOS Tahoe. Rebuilt from scratch in Swift, based on a paid app I studied with REA (Reverse Engineer Anything).",
+      "claudeBuddy": "Fork of Claude Buddy (by Syed Ali Asghar, built on Janelle Tan's Touchbar Claude), which shows on the Touch Bar what Claude Code is doing. I adapted it to a single usage screen with the mascot always visible.",
+      "restartTouchbar": "Keyboard shortcut that unfreezes the MacBook's Touch Bar without rebooting. Born from my own problem, installs with one command and uses no sudo."
+    },
+    "showMore": "See more projects",
+    "back": "Back to portfolio",
+    "allTitle": "All projects",
+    "allSubtitle": "Browse by technology, as a grid or as rows.",
+    "filter": "Technologies",
+    "clearFilter": "Clear filter",
+    "grid": "Grid view",
+    "list": "Row view",
+    "empty": "No projects use these technologies."
   },
   "Contact": {
     "ContactCard": {
@@ -88,7 +102,7 @@
     "button": "View my resume"
   },
   "Footer": {
-    "tagline": "Front-end developer dedicated to building fast, accessible interfaces with careful attention to detail.",
+    "tagline": "Full Stack developer dedicated to building fast, accessible interfaces with careful attention to detail.",
     "contactTitle": "Contact",
     "rights": "All rights reserved.",
     "backToTop": "Back to top"

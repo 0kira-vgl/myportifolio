@@ -1,22 +1,33 @@
 {
-  "notes": {
-    "demo": "https://nlwnotes.vercel.app/",
-    "repository": "https://github.com/0kira-vgl/nlwNotes"
-  },
-  "readFy": {
-    "demo": "https://github.com/0kira-vgl/readFy",
-    "repository": "https://github.com/0kira-vgl/readFy"
-  },
-  "dailyDiet": {
-    "demo": "https://github.com/0kira-vgl",
-    "repository": "https://github.com/0kira-vgl/rnDailyDiet"
-  },
   "kore": {
-    "demo": "https://ledger-financial.vercel.app/",
-    "repository": ""
+    "demo": "https://ledger-financial.vercel.app/"
   },
-  "toDoApp": {
-    "demo": "https://to-do-list-0kira-vgl.vercel.app",
-    "repository": "https://github.com/0kira-vgl/toDoList"
+  "boopaste": {
+    "demo": "https://boopaste.vercel.app/",
+    "repository": "https://github.com/0kira-vgl/boopaste"
+  },
+  "nexoKore": {
+    "demo": "https://nexokore.com.br/"
+  },
+  "minhaTesoura": {
+    "demo": "https://nexokore.com.br/minhatesoura"
+  },
+  "florDePitanga": {
+    "demo": "https://flordepitangakids.com.br/"
+  },
+  "caciques": {
+    "demo": "https://caciques.com.br/"
+  },
+  "vitoriaBotelho": {
+    "demo": "https://vitoriabotelho.vercel.app"
+  },
+  "launchGrid": {
+    "repository": "https://github.com/0kira-vgl/launchgrid"
+  },
+  "claudeBuddy": {
+    "repository": "https://github.com/0kira-vgl/claude-buddy"
+  },
+  "restartTouchbar": {
+    "repository": "https://github.com/0kira-vgl/restart-touchbar"
   }
 }

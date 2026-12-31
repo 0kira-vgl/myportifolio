@@ -12,14 +12,14 @@
   "Introduction": {
     "titleName": "Olá, eu sou o Matheus...",
     "titleDev": "Seu próximo desenvolvedor",
-    "subtitle": "Me chamo Matheus Tiburcio, um dedicado desenvolvedor Front-end.",
+    "subtitle": "Me chamo Matheus Tiburcio, um dedicado desenvolvedor Full Stack.",
     "down": "Deslize para baixo..."
   },
   "AboutMe": {
     "title": "Sobre mim",
     "subtitle": "Conheça a história por trás do desenvolvedor, a essência do código",
     "terminalGreeting": "Olá, sou Matheus Tiburcio",
-    "bio1": "Tenho o curso <highlight>Técnico em Desenvolvimento de Sistemas</highlight> pela <highlight>ETEC Rubens de Faria e Souza</highlight> e estou cursando <highlight>Ciência da Computação</highlight> pela UNIP. Minha paixão por tecnologia me levou a atuar como <highlight>desenvolvedor full stack</highlight>, trabalhando com <highlight>ReactJS, React Native, Next.js e TypeScript</highlight> no front-end, e <highlight>Node.js e NestJS</highlight> no back-end.",
+    "bio1": "Tenho o curso <highlight>Técnico em Desenvolvimento de Sistemas</highlight> pela <highlight>ETEC Rubens de Faria e Souza</highlight> e estou cursando <highlight>Ciência da Computação</highlight>. Minha paixão por tecnologia me levou a atuar como <highlight>desenvolvedor full stack</highlight>, trabalhando com <highlight>ReactJS, React Native, Next.js e TypeScript</highlight> no front-end, e <highlight>Node.js e NestJS</highlight> no back-end.",
     "bio2": "Já tive a oportunidade de realizar <highlight>freelances para o exterior</highlight> e atualmente trabalho como <highlight>Desenvolvedor Full Stack</highlight> na <mindGroupLink>Mind Group</mindGroupLink>, uma software house, atuando em projetos que cobrem toda a stack. O que me motiva é a <highlight>constante evolução da tecnologia</highlight> e as infinitas possibilidades que ela proporciona.",
     "bio3": "Além da programação, gosto de <highlight>cozinhar, ler mangás e livros e ir à academia</highlight>. Meu pai foi uma <highlight>grande influência</highlight> para eu entrar nessa área, e estou sempre em busca de novos desafios e aprendizados."
   },
@@ -31,12 +31,12 @@
     },
     "item2": {
       "title": "Explorando o JavaScript",
-      "date": "Fevereiro, 2024",
+      "date": "Fevereiro, 2023",
       "description": "Dei meus primeiros passos com JavaScript, evoluindo para o React e desenvolvendo aplicações cada vez mais dinâmicas e interativas."
     },
     "item3": {
       "title": "Avançando com React",
-      "date": "Junho, 2025",
+      "date": "Junho, 2024",
       "description": "Aprofundei meus conhecimentos adotando Next.js, integração com APIs, deploy de aplicações e boas práticas como Clean Architecture e padrões de código mais robustos."
     },
     "item4": {
@@ -69,15 +69,29 @@
     "subtitle": "Veja os projetos onde coloquei meus conhecimentos em prática.",
     "repoButtonCard": "Repositório",
     "privateButtonCard": "Privado",
-    "privateTooltip": "Este é um projeto SaaS com código-fonte fechado",
+    "privateTooltip": "Projeto com código-fonte fechado",
     "button": "Ver mais repositórios",
     "descriptions": {
-      "notes": "Expert Notes é um aplicativo de notas que permite ao usuário criar e gerenciar notas de forma simples e eficiente.",
-      "dailyDiet": "DailyDiet rastreia as refeições, monitora o progresso da dieta e fornece feedback motivacional com uma interface codificada por cores fácil de usar.",
-      "toDoApp": "Uma de lista de tarefas onde os usuários podem adicionar, marcar como concluídas e excluir tarefas.",
-      "readFy": "Este é o projeto do meu TCC, um app que visa incentivar a leitura por meio de metas, lista de livros, lembretes e mais!",
-      "kore": "Kore é um app de controle financeiro pessoal que centraliza receitas, despesas e resumos mensais e anuais em um painel simples e visual."
-    }
+      "kore": "Kore é um app de controle financeiro pessoal que centraliza receitas, despesas e resumos mensais e anuais em um painel simples e visual.",
+      "boopaste": "Um projeto diferente: uma ferramenta de terminal para macOS, feita em Rust, que transforma a imagem copiada em caminho de arquivo na hora de colar. Open source sob licença MIT e instalável via Homebrew.",
+      "nexoKore": "Site da NexoKore, onde criamos landing pages, sistemas sob medida e automações. Projeto com código fechado.",
+      "minhaTesoura": "Painel de gestão para barbearias: checklist por cargo, POPs em PDF, onboarding, mensagens, vendas e acessos em um só lugar. Projeto com código fechado.",
+      "florDePitanga": "Loja de moda infantil e juvenil com um sistema de gestão completo por trás: estoque, mensagens e contatos de clientes, planilhas e acompanhamento de leads. Projeto com código fechado.",
+      "caciques": "Site da Barbearia Cacique's, com serviços, loja, portfólio de trabalhos, unidades e agendamento. Projeto com código fechado.",
+      "vitoriaBotelho": "Site de portfólio e currículo para uma profissional de Recursos Humanos, com tema claro e escuro e currículo em PDF.",
+      "launchGrid": "App para macOS que traz de volta a grade de apps do Launchpad, removido no macOS Tahoe. Recriado do zero em Swift, a partir de um app pago que estudei com o REA (Reverse Engineer Anything).",
+      "claudeBuddy": "Fork do Claude Buddy (de Syed Ali Asghar, baseado no Touchbar Claude de Janelle Tan), que mostra na Touch Bar o que o Claude Code está fazendo. Adaptei para uma única tela de uso, com o mascote sempre visível.",
+      "restartTouchbar": "Atalho de teclado que destrava a Touch Bar do MacBook sem reiniciar o computador. Nasceu de um problema meu, instala com um comando e não usa sudo."
+    },
+    "showMore": "Ver mais projetos",
+    "back": "Voltar ao portfólio",
+    "allTitle": "Todos os projetos",
+    "allSubtitle": "Explore por tecnologia, em grade ou em linhas.",
+    "filter": "Tecnologias",
+    "clearFilter": "Limpar filtro",
+    "grid": "Ver em grade",
+    "list": "Ver em linhas",
+    "empty": "Nenhum projeto com essas tecnologias."
   },
   "Contact": {
     "ContactCard": {
@@ -88,7 +102,7 @@
     "button": "Veja meu currículo"
   },
   "Footer": {
-    "tagline": "Desenvolvedor Front-end dedicado a construir interfaces rápidas, acessíveis e cuidadas nos detalhes.",
+    "tagline": "Desenvolvedor Full Stack dedicado a construir interfaces rápidas, acessíveis e cuidadas nos detalhes.",
     "contactTitle": "Contato",
     "rights": "Todos os direitos reservados.",
     "backToTop": "Voltar ao topo"

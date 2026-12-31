@@ -70,6 +70,7 @@ export function NameLogo({ className, ...props }: NameLogoProps) {
   return (
     <a
       href="#home"
+      aria-label="Matheus Tiburcio"
       onClick={(e) => {
         e.preventDefault();
         scrollToSection("home");

@@ -36,7 +36,7 @@ export function Introduction() {
             <h2 className="shimmer-text text-5xl font-semibold leading-tight text-slate-800 lg:text-6xl">
               {t("titleDev")}{" "}
               <span className="bg-gradient-light bg-clip-text font-extrabold text-transparent dark:bg-gradient-dark lg:mt-2 lg:block">
-                Front-end ;&#41;
+                Full Stack ;&#41;
               </span>
             </h2>
           </motion.div>

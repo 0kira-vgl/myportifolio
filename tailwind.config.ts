@@ -68,6 +68,11 @@ const config = {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        // empurrãozinho periódico, para chamar atenção também sem hover
+        nudge: {
+          "0%, 70%, 90%, 100%": { transform: "translate(0, 0)" },
+          "80%": { transform: "translate(3px, -3px)" },
+        },
         "carousel-progress": {
           from: { width: "0%" },
           to: { width: "100%" },
@@ -76,6 +81,7 @@ const config = {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        nudge: "nudge 2.8s ease-in-out infinite",
         "carousel-progress": "carousel-progress 3.5s linear forwards",
       },
 

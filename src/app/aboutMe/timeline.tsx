@@ -20,13 +20,11 @@ export function Timeline() {
   return (
     <>
       <ol className="relative border-s border-gray-200 dark:border-gray-800">
-        <motion.div
+        <motion.li
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5, ease: "easeInOut" }}
-        >
-          <li className="mb-10 ms-6">
+          transition={{ duration: 0.5, ease: "easeInOut" }} className="mb-10 ms-6">
             <span className="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-violet-100 ring-4 ring-zinc-100 dark:bg-violet-900 dark:ring-gray-900">
               <FaPlay className="size-3 text-violet-800 dark:text-violet-300" />
             </span>
@@ -39,11 +37,9 @@ export function Timeline() {
             <p className="mb-4 text-base font-normal text-gray-500 dark:text-gray-400">
               {t("item1.description")}
             </p>
-          </li>
-        </motion.div>
+        </motion.li>
 
-        <motion.div {...animationProps}>
-          <li className="mb-10 ms-6">
+        <motion.li {...animationProps} className="mb-10 ms-6">
             <span className="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-violet-100 ring-4 ring-zinc-100 dark:bg-violet-900 dark:ring-gray-900">
               <IoLogoJavascript className="size-3 text-violet-800 dark:text-violet-300" />
             </span>
@@ -56,11 +52,9 @@ export function Timeline() {
             <p className="text-base font-normal text-gray-500 dark:text-gray-400">
               {t("item2.description")}
             </p>
-          </li>
-        </motion.div>
+        </motion.li>
 
-        <motion.div {...animationProps}>
-          <li className="mb-10 ms-6">
+        <motion.li {...animationProps} className="mb-10 ms-6">
             <span className="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-violet-100 ring-4 ring-zinc-100 dark:bg-violet-900 dark:ring-gray-900">
               <GrReactjs className="size-3 text-violet-800 dark:text-violet-300" />
             </span>
@@ -73,11 +67,9 @@ export function Timeline() {
             <p className="text-base font-normal text-gray-500 dark:text-gray-400">
               {t("item3.description")}
             </p>
-          </li>
-        </motion.div>
+        </motion.li>
 
-        <motion.div {...animationProps}>
-          <li className="ms-6">
+        <motion.li {...animationProps} className="ms-6">
             <span className="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-violet-100 ring-4 ring-zinc-100 dark:bg-violet-900 dark:ring-gray-900">
               <FiCompass className="size-3 text-violet-800 dark:text-violet-300" />
             </span>
@@ -104,8 +96,7 @@ export function Timeline() {
                 ),
               })}
             </p>
-          </li>
-        </motion.div>
+        </motion.li>
       </ol>
     </>
   );

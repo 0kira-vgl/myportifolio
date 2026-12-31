@@ -91,9 +91,9 @@ export function Footer() {
 
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 sm:gap-16">
           <div className="space-y-4">
-            <h4 className="font-code text-xs uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+            <h2 className="font-code text-xs uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
               {t("Header.navegationTitle")}
-            </h4>
+            </h2>
             <ul className="space-y-3">
               {SECTIONS.map((key) => (
                 <li key={key}>
@@ -113,9 +113,9 @@ export function Footer() {
           </div>
 
           <div className="min-w-0 space-y-4">
-            <h4 className="font-code text-xs uppercase tracking-wider text-zinc-400 dark:text-zinc-500">
+            <h2 className="font-code text-xs uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
               {t("Footer.contactTitle")}
-            </h4>
+            </h2>
             <a
               href="mailto:matheusgtiburcio@gmail.com"
               className={`${textLinkClassName} flex items-center gap-2 break-all`}
@@ -139,7 +139,7 @@ export function Footer() {
       <Separator />
 
       <div className="mx-auto flex w-[92%] max-w-6xl items-center justify-center py-6 text-center">
-        <span className="font-code text-xs text-zinc-500 dark:text-zinc-500">
+        <span className="font-code text-xs text-zinc-500 dark:text-zinc-400">
           © 2024{currentYear > 2024 ? `-${currentYear}` : ""} Matheus Tiburcio.{" "}
           {t("Footer.rights")}
         </span>

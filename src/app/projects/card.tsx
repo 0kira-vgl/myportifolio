@@ -39,12 +39,10 @@ const IconsCard = ({ alt, titleicon, ...props }: IconsCardProps) => {
 type BigCardsProps = ImageProps & {
   title: string;
   description: string;
-  demo: string;
-  repository: string;
-  shortly?: boolean;
-  repositoryShortly?: boolean;
-  isPrivate?: boolean;
+  demo?: string;
+  repository?: string;
   priority?: boolean;
+  layout?: "grid" | "list";
   icons: Icon[]; // passando a lista de ícones aqui
 };
 
@@ -53,20 +51,36 @@ export function Card({
   description,
   demo,
   repository,
-  shortly,
-  repositoryShortly,
-  isPrivate,
   priority,
+  alt,
+  layout = "grid",
   icons, // Recebe a lista de ícones
   ...props
 }: BigCardsProps) {
+  const isList = layout === "list";
+
   return (
-    <div className="flex rounded-xl border shadow-lg transition-transform duration-500 hover:scale-[1.03]">
-      <div className="p-2">
-        <div className="aspect-video overflow-hidden rounded-lg">
-          <Image {...props} priority={priority} alt="Notes Project" />
+    <div
+      className={`flex flex-col rounded-xl border shadow-lg transition-transform duration-500 ${isList ? "hover:scale-[1.01]" : "hover:scale-[1.03]"}`}
+    >
+      <div
+        className={`flex grow flex-col p-2 ${isList ? "md:flex-row md:items-center md:gap-3" : ""}`}
+      >
+        <div
+          className={`aspect-video overflow-hidden rounded-lg ${isList ? "md:w-80 md:shrink-0" : ""}`}
+        >
+          <Image
+            sizes={
+              isList
+                ? "(min-width: 768px) 320px, 100vw"
+                : "(min-width: 1024px) 600px, 100vw"
+            }
+            {...props}
+            priority={priority}
+            alt={alt}
+          />
         </div>
-        <div className="flex grow flex-col p-3">
+        <div className="flex grow flex-col self-stretch p-3">
           <h2 className="text-lg font-bold text-slate-800 dark:bg-gradient-text-dark dark:bg-clip-text dark:text-neutral-50 dark:text-transparent">
             {title}
           </h2>
@@ -74,7 +88,7 @@ export function Card({
             {description}
           </p>
 
-          <div className="mt-auto flex flex-col gap-3 space-y-1.5 lg:flex-row lg:justify-between lg:space-y-0">
+          <div className="mt-auto flex flex-col gap-3 lg:flex-row lg:flex-wrap lg:items-center lg:justify-between">
             <div className="flex items-center gap-2">
               {/* Renderiza os ícones dinamicamente */}
               {icons.map((icon, index) => (
@@ -88,14 +102,11 @@ export function Card({
               ))}
             </div>
             <div className="flex flex-col justify-center space-y-2 lg:flex-row lg:items-center lg:space-x-3 lg:space-y-0">
-              <DemoButton href={demo} shortly={shortly} />
-              {isPrivate ? (
-                <PrivateButton />
+              {demo && <DemoButton href={demo} />}
+              {repository ? (
+                <RepositoryButton href={repository} />
               ) : (
-                <RepositoryButton
-                  href={repository}
-                  shortly={repositoryShortly}
-                />
+                <PrivateButton />
               )}
             </div>
           </div>
