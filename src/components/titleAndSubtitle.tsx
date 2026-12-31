@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 
 type TitleProps = ComponentProps<"h2"> & {
   children: string;
+  as?: "h1" | "h2";
 };
 
 type SubtitleProps = ComponentProps<"p"> & {
@@ -18,10 +19,10 @@ const animProps = {
   viewport: { once: true },
 };
 
-const Title = (props: TitleProps) => {
+const Title = ({ as: Heading = "h2", ...props }: TitleProps) => {
   return (
     <motion.div {...animProps} transition={{ duration: 0.8 }}>
-      <h2
+      <Heading
         {...props}
         className={twMerge(
           "pb-2 text-center text-4xl font-extrabold text-slate-800 dark:bg-gradient-text-dark dark:bg-clip-text dark:text-neutral-100 dark:text-transparent",
@@ -29,7 +30,7 @@ const Title = (props: TitleProps) => {
         )}
       >
         {props.children}
-      </h2>
+      </Heading>
     </motion.div>
   );
 };

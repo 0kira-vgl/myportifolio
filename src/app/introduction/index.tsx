@@ -33,7 +33,7 @@ export function Introduction() {
             <h1 className="hidden font-semibold text-slate-800 dark:bg-gradient-text-dark dark:bg-clip-text dark:text-transparent lg:block lg:text-7xl">
               {t("titleName")}
             </h1>
-            <h2 className="shimmer-text text-5xl font-semibold leading-tight text-slate-800 lg:text-6xl">
+            <h2 className="shimmer-text text-[clamp(2.5rem,13vw,3rem)] font-semibold leading-tight text-slate-800 lg:text-6xl">
               {t("titleDev")}{" "}
               <span className="bg-gradient-light bg-clip-text font-extrabold text-transparent dark:bg-gradient-dark lg:mt-2 lg:block">
                 Full Stack ;&#41;

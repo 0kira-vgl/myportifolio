@@ -3,6 +3,7 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { buttonVariants } from "../../components/ui/button";
 import { Cards } from "./cards";
+import { Link } from "@/routing";
 import { useTranslations } from "next-intl";
 import { Title, Subtitle } from "../../components/titleAndSubtitle";
 import * as motion from "framer-motion/client";
@@ -29,7 +30,7 @@ export function Projects() {
         transition={{ duration: 0.4, ease: "easeOut", delay: 0.2 }}
         className="flex flex-wrap justify-center gap-3 pt-10 lg:pt-12"
       >
-        <a
+        <Link
           href="/projects"
           target="_blank"
           className={buttonVariants({
@@ -46,7 +47,7 @@ export function Projects() {
               <ArrowUpRight className="absolute inset-0 size-5 -translate-x-full translate-y-full transition-transform duration-300 group-hover:translate-x-0 group-hover:translate-y-0" />
             </span>
           </span>
-        </a>
+        </Link>
         <a
           href="https://github.com/0kira-vgl?tab=repositories"
           target="_blank"

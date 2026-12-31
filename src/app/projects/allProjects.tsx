@@ -55,7 +55,7 @@ export function AllProjects() {
       </nav>
 
       <header className="py-10">
-        <Title>{t("allTitle")}</Title>
+        <Title as="h1">{t("allTitle")}</Title>
         <Subtitle className="max-w-md">{t("allSubtitle")}</Subtitle>
       </header>
 

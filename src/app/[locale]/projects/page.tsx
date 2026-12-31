@@ -1,10 +1,15 @@
-import type { Metadata } from "next";
+import { unstable_setRequestLocale } from "next-intl/server";
 import { AllProjects } from "@/app/projects/allProjects";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Matheus Tiburcio | Projects",
-};
+type Props = { params: { locale: string } };
 
-export default function ProjectsPage() {
+export function generateMetadata({ params: { locale } }: Props) {
+  return pageMetadata(locale, "/projects");
+}
+
+export default function ProjectsPage({ params: { locale } }: Props) {
+  unstable_setRequestLocale(locale);
+
   return <AllProjects />;
 }

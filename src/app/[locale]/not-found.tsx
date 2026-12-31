@@ -1,5 +1,8 @@
+"use client";
+
+import { useTranslations } from "next-intl";
 import { Separator } from "@/components/ui/separator";
-import Link from "next/link";
+import { Link } from "@/routing";
 import { CgWebsite } from "react-icons/cg";
 import { MdKeyboardArrowRight } from "react-icons/md";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
@@ -7,6 +10,8 @@ import { buttonVariants } from "@/components/ui/button";
 import { GoArrowLeft } from "react-icons/go";
 
 export default function Notfound() {
+  const t = useTranslations("NotFound");
+
   return (
     <div className="flex h-screen flex-col items-center justify-center">
       <div className="w-full max-w-xl px-6 lg:px-0">
@@ -14,12 +19,12 @@ export default function Notfound() {
           <span className="font-semibold text-slate-800 dark:text-zinc-50">
             404
           </span>
-          <h2 className="text-5xl font-semibold text-slate-800 dark:text-zinc-50">
-            This page does not exist
-          </h2>
+          <h1 className="text-4xl font-semibold sm:text-5xl text-slate-800 dark:text-zinc-50">
+            {t("title")}
+          </h1>
 
           <p className="text-base text-zinc-500">
-            Sorry, we couldn’t find the page you’re looking for.
+            {t("description")}
           </p>
         </div>
 
@@ -33,10 +38,10 @@ export default function Notfound() {
             </div>
             <div className="flex-auto">
               <h2 className="mb-1.5 text-base font-semibold leading-6">
-                My Portfolio
+                {t("portfolio")}
               </h2>
               <span className="text-sm leading-6">
-                Check out my portfolio again.
+                {t("portfolioText")}
               </span>
             </div>
             <MdKeyboardArrowRight className="size-5 dark:text-zinc-50" />
@@ -54,10 +59,10 @@ export default function Notfound() {
             </div>
             <div className="flex-auto">
               <h2 className="mb-1.5 text-base font-semibold leading-6">
-                My GitHub
+                {t("github")}
               </h2>
               <span className="text-sm leading-6">
-                Visit my GitHub profile.
+                {t("githubText")}
               </span>
             </div>
             <MdKeyboardArrowRight className="size-5 dark:text-zinc-50" />
@@ -75,10 +80,10 @@ export default function Notfound() {
             </div>
             <div className="flex-auto">
               <h2 className="mb-1.5 text-base font-semibold leading-6">
-                My LinkedIn
+                {t("linkedin")}
               </h2>
               <span className="text-sm leading-6">
-                Visit my LinkedIn profile.
+                {t("linkedinText")}
               </span>
             </div>
             <MdKeyboardArrowRight className="size-5 dark:text-zinc-50" />
@@ -95,7 +100,7 @@ export default function Notfound() {
             })}
           >
             <GoArrowLeft className="size-4" />
-            Back to Portfolio
+            {t("back")}
           </Link>
         </div>
       </div>

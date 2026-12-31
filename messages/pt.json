@@ -1,4 +1,10 @@
 {
+  "Metadata": {
+    "homeTitle": "Matheus Tiburcio | Desenvolvedor Full Stack",
+    "homeDescription": "Portfólio de Matheus Tiburcio, desenvolvedor Full Stack com React, Next.js, TypeScript, Node.js e NestJS. Veja projetos, habilidades e contato.",
+    "projectsTitle": "Projetos | Matheus Tiburcio, Desenvolvedor Full Stack",
+    "projectsDescription": "Projetos de Matheus Tiburcio: aplicações web, sites e ferramentas para devs com Next.js, TypeScript, Rust e mais. Filtre por tecnologia."
+  },
   "Header": {
     "home": "Início",
     "aboutMe": "Sobre mim",
@@ -106,5 +112,17 @@
     "contactTitle": "Contato",
     "rights": "Todos os direitos reservados.",
     "backToTop": "Voltar ao topo"
+  },
+  "NotFound": {
+    "metaTitle": "404 | Matheus Tiburcio",
+    "title": "Esta página não existe",
+    "description": "Não encontrei a página que você está procurando.",
+    "portfolio": "Meu Portfólio",
+    "portfolioText": "Volte para o meu portfólio.",
+    "github": "Meu GitHub",
+    "githubText": "Visite meu perfil no GitHub.",
+    "linkedin": "Meu LinkedIn",
+    "linkedinText": "Visite meu perfil no LinkedIn.",
+    "back": "Voltar ao Portfólio"
   }
 }
